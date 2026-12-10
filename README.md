@@ -1,5 +1,5 @@
 # CheckBit — 업비트 실시간 데이터 기반 비트코인 이상탐지
-
+본 프로젝트는 건국대 컴퓨터공학부 2026년 2학기 졸업프로젝트2 과목의 결과물임
 Upbit WebSocket 실시간 수집 → CSV 저장·전처리 → LSTM AutoEncoder 이상탐지 → FastAPI → 웹 대시보드 시각화 → 탐지 이력·근거·사용자 판정.
 
 - 서비스: https://checkbit.site (Nginx: `/` 정적 파일, `/api/*` → FastAPI `127.0.0.1:8000`)
